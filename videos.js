@@ -1,6 +1,267 @@
 window.KIDS_DATA = {
-  "updated": "2026-12-02 01:43",
+  "updated": "2026-12-03 01:53",
   "videos": [
+    {
+      "id": "3b8xB1uOEcE",
+      "title": "Bluey's Balloon Highlights from 100th Macy's Parade 2026 💙 🎄 | Bluey",
+      "channel": "Bluey",
+      "category": "story",
+      "s": 16,
+      "e": 19,
+      "published": "2026-12-02T16:00:10+00:00"
+    },
+    {
+      "id": "lrHhnDu6C4E",
+      "title": "🔴 LIVE! Ben and Holly's Little Kingdom Full Episodes ✨ Kids Cartoons - SEASON 2 🔴",
+      "channel": "Ben & Holly's Little Kingdom",
+      "category": "story",
+      "s": 12,
+      "e": 17,
+      "published": "2026-12-02T15:16:15+00:00"
+    },
+    {
+      "id": "VXN_XtWME_U",
+      "title": "🔴 LIVE: Peppa Pig’s BEST Adventures with Baby Evie! 🍼 | BRAND NEW Peppa Pig Minisodes ✨",
+      "channel": "Ben & Holly's Little Kingdom",
+      "category": "story",
+      "s": 12,
+      "e": 17,
+      "published": "2026-12-02T15:12:37+00:00"
+    },
+    {
+      "id": "2ac3lZ239ZU",
+      "title": "🔴 Celebrate the Holidays With Super Simple Live 🎄 | Best Christmas Kids Songs | Super Simple Songs",
+      "channel": "Super Simple Songs",
+      "category": "song",
+      "s": 0,
+      "e": 9,
+      "published": "2026-12-02T15:02:30+00:00"
+    },
+    {
+      "id": "oIpDb4L3Kds",
+      "title": "🔴 Carl's Car Wash Episode Livestream | Cartoons For Kids | Super Simple Songs",
+      "channel": "Carl's Car Wash",
+      "category": "story",
+      "s": 4,
+      "e": 9,
+      "published": "2026-12-02T15:02:03+00:00"
+    },
+    {
+      "id": "t_LGwl2lfOc",
+      "title": "The Mysterious Egg Hunt🐣 🐵 Full Episodes | Curious George",
+      "channel": "Curious George",
+      "category": "story",
+      "s": 12,
+      "e": 17,
+      "published": "2026-12-02T15:00:09+00:00"
+    },
+    {
+      "id": "gX6OldcpDBI",
+      "title": "🔴 LIVE! Ben and Holly's Little Kingdom Full Episodes ✨ Kids Cartoons - SEASON 2 🔴",
+      "channel": "Ben & Holly's Little Kingdom",
+      "category": "story",
+      "s": 12,
+      "e": 17,
+      "published": "2026-12-02T14:56:17+00:00"
+    },
+    {
+      "id": "pXnf065fAo8",
+      "title": "🔴 LIVE: Peppa Pig’s BEST Adventures with Baby Evie! 🍼 | BRAND NEW Peppa Pig Minisodes ✨",
+      "channel": "Ben & Holly's Little Kingdom",
+      "category": "story",
+      "s": 12,
+      "e": 17,
+      "published": "2026-12-02T14:56:05+00:00"
+    },
+    {
+      "id": "O6LtTUu-cPg",
+      "title": "Peppa Pig & Suzy Meet Mr Beaver! 🦫 Building a Beaver Dam on Holiday | BRAND NEW Stories | 4 Hours",
+      "channel": "Peppa Pig",
+      "category": "story",
+      "s": 8,
+      "e": 15,
+      "published": "2026-12-02T14:15:04+00:00"
+    },
+    {
+      "id": "zgG5HiuXiW4",
+      "title": "Toy Town Troubles + MORE with Steve and Maggie | Dollhouse Magic, Finger Family & Baby Shark",
+      "channel": "Steve and Maggie",
+      "category": "english",
+      "s": 6,
+      "e": 13,
+      "published": "2026-12-02T13:45:31+00:00"
+    },
+    {
+      "id": "21EouCVt-Lg",
+      "title": "🔍 DETECTIVE PATO Is on the Case! Can Pocoyo Solve the Mystery? | Pocoyo English | Cartoons for Kids",
+      "channel": "Pocoyo",
+      "category": "story",
+      "s": 4,
+      "e": 10,
+      "published": "2026-12-02T13:00:10+00:00"
+    },
+    {
+      "id": "ZLucVanZBy8",
+      "title": "🔴 LIVE: Peppa Pig & Baby Evie's Funniest Moments! 🍼 | Big Sister Fun ✨ | Kids Cartoons | 4K",
+      "channel": "Peppa Pig",
+      "category": "story",
+      "s": 8,
+      "e": 15,
+      "published": "2026-12-02T12:35:56+00:00"
+    },
+    {
+      "id": "6YX9dJTbGk0",
+      "title": "🔴 LIVE: Peppa & Baby Evie’s Most Adorable Playtime Ever! 🍼 Kids Cartoons ✨",
+      "channel": "Peppa Pig",
+      "category": "story",
+      "s": 8,
+      "e": 15,
+      "published": "2026-12-02T12:14:12+00:00"
+    },
+    {
+      "id": "lo1wzf9WHWw",
+      "title": "Peppa Pig Tales 🤢 George Gets SICK! | Catching a Cold! 🌡️   LEGO DUPLO Peppa Pig Stories",
+      "channel": "Peppa Pig",
+      "category": "story",
+      "s": 8,
+      "e": 15,
+      "published": "2026-12-02T12:00:17+00:00"
+    },
+    {
+      "id": "uNe0NyptO1U",
+      "title": "🔴 LIVE: Pocoyo and NINA 🌟 Full Episodes Marathon! Fun Adventures for Kids | Pocoyo English",
+      "channel": "Pocoyo",
+      "category": "story",
+      "s": 4,
+      "e": 10,
+      "published": "2026-12-02T10:16:57+00:00"
+    },
+    {
+      "id": "GpG4Ow4YEkM",
+      "title": "Shiny Gold & Silver Play Hide and Seek! | Hide and Sparkle | Full Episode S3 E8 | Colourblocks",
+      "channel": "Colourblocks",
+      "category": "know",
+      "s": 7,
+      "e": 11,
+      "published": "2026-12-02T10:00:16+00:00"
+    },
+    {
+      "id": "bfmUCH3msEk",
+      "title": "엄마 까투리 | S5 | 하루 종일 숲속 친구들과 놀아요! | 전체 이야기 이어보기 | 모아보기 연속보기❤️",
+      "channel": "엄마 까투리",
+      "category": "ko",
+      "s": 0,
+      "e": 19,
+      "published": "2026-12-02T09:54:24+00:00"
+    },
+    {
+      "id": "ZmDHWG2dXxM",
+      "title": "엄마 까투리 | S5 | 하루 종일 숲속 친구들과 놀아요! | 전체 이야기 이어보기 | 모아보기 연속보기❤️",
+      "channel": "엄마 까투리",
+      "category": "ko",
+      "s": 0,
+      "e": 19,
+      "published": "2026-12-02T09:31:39+00:00"
+    },
+    {
+      "id": "mv4MkTcf-Z8",
+      "title": "Baby Evie’s Magical Winter Wonderland! ❄️ Christmas Adventures with Peppa Pig | Kids Cartoons | 4K",
+      "channel": "Peppa Pig",
+      "category": "story",
+      "s": 8,
+      "e": 15,
+      "published": "2026-12-02T08:32:29+00:00"
+    },
+    {
+      "id": "aC17gggDVHA",
+      "title": "🔴 LIVE: Santa Visits Peppa Pig & Baby Evie! 🎄 Winter Adventures | Kids Cartoons | 4K",
+      "channel": "Peppa Pig",
+      "category": "story",
+      "s": 8,
+      "e": 15,
+      "published": "2026-12-02T08:11:12+00:00"
+    },
+    {
+      "id": "3NcO-pRSOFU",
+      "title": "🔴 LIVE: Peppa Pig’s BEST Adventures with Baby Evie! 🍼 | BRAND NEW Peppa Pig Minisodes ✨",
+      "channel": "Ben & Holly's Little Kingdom",
+      "category": "story",
+      "s": 12,
+      "e": 17,
+      "published": "2026-12-02T07:11:15+00:00"
+    },
+    {
+      "id": "TCFjDgPG7lg",
+      "title": "🔴 LIVE! 24 Hours of Hoi Poi Pinkfong Full Episodes | Christmas 2026 Special | @Pinkfong Official",
+      "channel": "Pinkfong (Baby Shark)",
+      "category": "song",
+      "s": 0,
+      "e": 19,
+      "published": "2026-12-02T04:35:39+00:00"
+    },
+    {
+      "id": "-Clso8l93WU",
+      "title": "🔴 LIVE! 24 Hours of Ninimo Full Episodes | Christmas 2026 Special | @Pinkfong Official",
+      "channel": "Pinkfong (Baby Shark)",
+      "category": "song",
+      "s": 0,
+      "e": 19,
+      "published": "2026-12-02T04:17:04+00:00"
+    },
+    {
+      "id": "V641VTDol-o",
+      "title": "🔴 LIVE! Ben and Holly's Little Kingdom Full Episodes ✨ Kids Cartoons - SEASON 2 🔴",
+      "channel": "Ben & Holly's Little Kingdom",
+      "category": "story",
+      "s": 12,
+      "e": 17,
+      "published": "2026-12-02T03:14:38+00:00"
+    },
+    {
+      "id": "mEQEIFT4MHk",
+      "title": "🔴 LIVE: Peppa Pig & Baby Evie's Funniest Moments! 🍼 | Big Sister Fun ✨ | Kids Cartoons | 4K",
+      "channel": "Peppa Pig",
+      "category": "story",
+      "s": 8,
+      "e": 15,
+      "published": "2026-12-02T00:43:52+00:00"
+    },
+    {
+      "id": "EpjlRIQjTOM",
+      "title": "Letter V | Get Ready, Get Set, Let's Learn About the Alphabet! | Jack Hartmann",
+      "channel": "Jack Hartmann",
+      "category": "english",
+      "s": 8,
+      "e": 15,
+      "published": "2026-12-02T00:00:02+00:00"
+    },
+    {
+      "id": "ItuOIzwDdrs",
+      "title": "🔴 LIVE: Peppa Pig’s BEST Adventures with Baby Evie! 🍼 | BRAND NEW Peppa Pig Minisodes ✨",
+      "channel": "Ben & Holly's Little Kingdom",
+      "category": "story",
+      "s": 12,
+      "e": 17,
+      "published": "2026-12-01T23:10:23+00:00"
+    },
+    {
+      "id": "60c6giYsFPA",
+      "title": "[Best of the Best] Pinkfong & Ninimo Kids Songs | Mysterious Machine & More! | Pinkfong Official",
+      "channel": "Pinkfong (Baby Shark)",
+      "category": "song",
+      "s": 0,
+      "e": 19,
+      "published": "2026-12-01T23:00:21+00:00"
+    },
+    {
+      "id": "tmgrXS4cANg",
+      "title": "Peppa Pig’s Jolly Holiday Season! 🎄 Christmas Cheer in English | Kids Cartoons | 4K",
+      "channel": "Peppa Pig",
+      "category": "story",
+      "s": 8,
+      "e": 15,
+      "published": "2026-12-01T22:43:36+00:00"
+    },
     {
       "id": "8g_6BC_MgZ0",
       "title": "How To Draw A Christmas Teddy Bear",
@@ -36,24 +297,6 @@ window.KIDS_DATA = {
       "s": 12,
       "e": 17,
       "published": "2026-12-01T15:00:06+00:00"
-    },
-    {
-      "id": "V641VTDol-o",
-      "title": "🔴 LIVE! Ben and Holly's Little Kingdom Full Episodes ✨ Kids Cartoons - SEASON 2 🔴",
-      "channel": "Ben & Holly's Little Kingdom",
-      "category": "story",
-      "s": 12,
-      "e": 17,
-      "published": "2026-12-01T14:56:20+00:00"
-    },
-    {
-      "id": "ItuOIzwDdrs",
-      "title": "🔴 LIVE: Peppa Pig’s BEST Adventures with Baby Evie! 🍼 | BRAND NEW Peppa Pig Minisodes ✨",
-      "channel": "Ben & Holly's Little Kingdom",
-      "category": "story",
-      "s": 12,
-      "e": 17,
-      "published": "2026-12-01T14:56:20+00:00"
     },
     {
       "id": "JChthq-TnIs",
@@ -101,24 +344,6 @@ window.KIDS_DATA = {
       "published": "2026-12-01T12:29:30+00:00"
     },
     {
-      "id": "mEQEIFT4MHk",
-      "title": "🔴 LIVE: Peppa Pig & Baby Evie's Funniest Moments! 🍼 | Big Sister Fun ✨ | Kids Cartoons | 4K",
-      "channel": "Peppa Pig",
-      "category": "story",
-      "s": 8,
-      "e": 15,
-      "published": "2026-12-01T12:12:41+00:00"
-    },
-    {
-      "id": "tmgrXS4cANg",
-      "title": "🔴 LIVE: Peppa Pig & Baby Evie’s Christmas Dinner! 🎄 Festive Food 🍰 | Kids Cartoons | 4K",
-      "channel": "Peppa Pig",
-      "category": "story",
-      "s": 8,
-      "e": 15,
-      "published": "2026-12-01T12:12:34+00:00"
-    },
-    {
       "id": "PUHEWsgAMx4",
       "title": "Sarah & Duck Go Sledding in the Snow! ❄️🛷 | Kids Cartoon | Sarah & Duck Official",
       "channel": "Sarah & Duck",
@@ -138,7 +363,7 @@ window.KIDS_DATA = {
     },
     {
       "id": "fUexCd2jzdU",
-      "title": "Bingo’s Secret School-Day Adventure | Super Hero Dog | CoComelon Nursery Rhymes & Kids Songs",
+      "title": "Bingo’s Secret Adventure | Super Hero Dog | CoComelon Nursery Rhymes & Kids Songs",
       "channel": "Cocomelon",
       "category": "song",
       "s": 0,
@@ -263,15 +488,6 @@ window.KIDS_DATA = {
       "published": "2026-11-30T15:00:13+00:00"
     },
     {
-      "id": "V0OEnZiJLzs",
-      "title": "🔴 Celebrate the Holidays With Super Simple Live 🎄 | Best Christmas Kids Songs | Super Simple Songs",
-      "channel": "Super Simple Songs",
-      "category": "song",
-      "s": 0,
-      "e": 9,
-      "published": "2026-11-30T14:29:09+00:00"
-    },
-    {
       "id": "AILPonCjCQg",
       "title": "Verandah Santa Snowglobe Cake with Myf vs Rove ☃️ 🎅 🎂 ! | Bluey Cake Off | Bluey",
       "channel": "Bluey",
@@ -308,15 +524,6 @@ window.KIDS_DATA = {
       "published": "2026-11-30T09:57:43+00:00"
     },
     {
-      "id": "bfmUCH3msEk",
-      "title": "엄마 까투리 | S5 | 하루 종일 숲속 친구들과 놀아요! | 전체 이야기 이어보기 | 모아보기 연속보기❤️",
-      "channel": "엄마 까투리",
-      "category": "ko",
-      "s": 0,
-      "e": 19,
-      "published": "2026-11-30T09:43:02+00:00"
-    },
-    {
       "id": "Uvy2KfQDKSs",
       "title": "🔴 LIVE: Peppa Pig’s BEST Adventures with Baby Evie! 🍼 | BRAND NEW Peppa Pig Minisodes ✨",
       "channel": "Ben & Holly's Little Kingdom",
@@ -324,33 +531,6 @@ window.KIDS_DATA = {
       "s": 12,
       "e": 17,
       "published": "2026-11-30T07:15:09+00:00"
-    },
-    {
-      "id": "Q4dxzOTNIyQ",
-      "title": "Merry Christmas from Peppa Pig! ❄️ Cosy Winter Stories | Kids Cartoons | 4K",
-      "channel": "Peppa Pig",
-      "category": "story",
-      "s": 8,
-      "e": 15,
-      "published": "2026-11-30T06:38:07+00:00"
-    },
-    {
-      "id": "n6gjsRqYrkg",
-      "title": "🔴 LIVE! Ben and Holly's Little Kingdom Full Episodes ✨ Kids Cartoons - SEASON 2 🔴",
-      "channel": "Ben & Holly's Little Kingdom",
-      "category": "story",
-      "s": 12,
-      "e": 17,
-      "published": "2026-11-30T03:11:50+00:00"
-    },
-    {
-      "id": "UO0Q360AAgw",
-      "title": "🔴 LIVE: Peppa Pig & Baby Evie's Funniest Moments! 🍼 | Big Sister Fun ✨ | Kids Cartoons | 4K",
-      "channel": "Peppa Pig",
-      "category": "story",
-      "s": 8,
-      "e": 15,
-      "published": "2026-11-30T00:36:12+00:00"
     },
     {
       "id": "ZMKPfjzLhAk",
@@ -362,15 +542,6 @@ window.KIDS_DATA = {
       "published": "2026-11-29T23:45:06+00:00"
     },
     {
-      "id": "rT5VCHyXW2g",
-      "title": "🔴 LIVE: Peppa Pig’s BEST Adventures with Baby Evie! 🍼 | BRAND NEW Peppa Pig Minisodes ✨",
-      "channel": "Ben & Holly's Little Kingdom",
-      "category": "story",
-      "s": 12,
-      "e": 17,
-      "published": "2026-11-29T23:16:09+00:00"
-    },
-    {
       "id": "y9gQidSwJAs",
       "title": "4 HOURS of Games! 🔴 | ﻿Bluey and Bingo PLAY with a Yoga Ball! 😄 🎾 | Bluey",
       "channel": "Bluey",
@@ -378,33 +549,6 @@ window.KIDS_DATA = {
       "s": 16,
       "e": 19,
       "published": "2026-11-29T21:09:10+00:00"
-    },
-    {
-      "id": "iYppADy3VPE",
-      "title": "Peppa Pig’s Merry Christmas Stories! ❄️ Festive Fun in English | Kids Cartoons | 4K",
-      "channel": "Peppa Pig",
-      "category": "story",
-      "s": 8,
-      "e": 15,
-      "published": "2026-11-29T20:37:51+00:00"
-    },
-    {
-      "id": "PMAjqCTXMKs",
-      "title": "🔴 LIVE! Ben and Holly's Little Kingdom Full Episodes ✨ Kids Cartoons - SEASON 2 🔴",
-      "channel": "Ben & Holly's Little Kingdom",
-      "category": "story",
-      "s": 12,
-      "e": 17,
-      "published": "2026-11-29T15:19:51+00:00"
-    },
-    {
-      "id": "geqRHiHh-aQ",
-      "title": "🔴 LIVE: Peppa Pig’s BEST Adventures with Baby Evie! 🍼 | BRAND NEW Peppa Pig Minisodes ✨",
-      "channel": "Ben & Holly's Little Kingdom",
-      "category": "story",
-      "s": 12,
-      "e": 17,
-      "published": "2026-11-29T15:12:08+00:00"
     },
     {
       "id": "Ef-FQjWSZ4U",
@@ -423,15 +567,6 @@ window.KIDS_DATA = {
       "s": 8,
       "e": 13,
       "published": "2026-11-29T14:00:16+00:00"
-    },
-    {
-      "id": "FxrCu7MErG0",
-      "title": "🔴 LIVE: Peppa Pig & Baby Evie's Funniest Moments! 🍼 | Big Sister Fun ✨ | Kids Cartoons | 4K",
-      "channel": "Peppa Pig",
-      "category": "story",
-      "s": 8,
-      "e": 15,
-      "published": "2026-11-29T12:36:19+00:00"
     },
     {
       "id": "1J2FsgEyl8M",
@@ -461,24 +596,6 @@ window.KIDS_DATA = {
       "published": "2026-11-29T11:00:37+00:00"
     },
     {
-      "id": "WymUfxEf-_0",
-      "title": "Peppa Pig’s Christmas Countdown! 🎄 Festive Family Fun with George | Kids Cartoons | 4K",
-      "channel": "Peppa Pig",
-      "category": "story",
-      "s": 8,
-      "e": 15,
-      "published": "2026-11-29T10:27:58+00:00"
-    },
-    {
-      "id": "xxMawVMjGgc",
-      "title": "🔴 LIVE: Peppa Pig’s BEST Adventures with Baby Evie! 🍼 | BRAND NEW Peppa Pig Minisodes ✨",
-      "channel": "Ben & Holly's Little Kingdom",
-      "category": "story",
-      "s": 12,
-      "e": 17,
-      "published": "2026-11-29T07:10:53+00:00"
-    },
-    {
       "id": "Jk6Loql8_54",
       "title": "엄마 까투리 | S7 Trailer | 산꼭대기 고순이네 | 시즌7 미리보기 제12화",
       "channel": "엄마 까투리",
@@ -495,15 +612,6 @@ window.KIDS_DATA = {
       "s": 16,
       "e": 19,
       "published": "2026-11-29T01:13:42+00:00"
-    },
-    {
-      "id": "xZxlBwlxKgM",
-      "title": "🔴 LIVE: Baby Evie's Cutest Giggle Marathon 🍼 | Peppa’s Big Sister Adventures ✨ | 4K",
-      "channel": "Peppa Pig",
-      "category": "story",
-      "s": 8,
-      "e": 15,
-      "published": "2026-11-29T00:54:07+00:00"
     },
     {
       "id": "UIpdDDZHmac",
@@ -642,21 +750,12 @@ window.KIDS_DATA = {
     },
     {
       "id": "47ywBN1LmME",
-      "title": "Bluey at Macy’s 2026 🎈💙 | Inflation Day | Bluey",
+      "title": "Bluey Balloon Inflation Day Celebrations | Macy’s 2026 🎈💙 | Bluey",
       "channel": "Bluey",
       "category": "story",
       "s": 16,
       "e": 19,
       "published": "2026-11-27T22:00:37+00:00"
-    },
-    {
-      "id": "4M1TGc82gg0",
-      "title": "🔴 Carl's Car Wash Episode Livestream | Cartoons For Kids | Super Simple Songs",
-      "channel": "Carl's Car Wash",
-      "category": "story",
-      "s": 4,
-      "e": 9,
-      "published": "2026-11-27T16:07:25+00:00"
     },
     {
       "id": "RBOCdEWQLXM",
@@ -1172,15 +1271,6 @@ window.KIDS_DATA = {
       "published": "2026-11-24T00:00:34+00:00"
     },
     {
-      "id": "O2RPFZBwWq0",
-      "title": "2 HOURS 🚘 | Bluey and Bingo on the Road Trip! ☺️ | Bluey",
-      "channel": "Bluey",
-      "category": "story",
-      "s": 16,
-      "e": 19,
-      "published": "2026-11-23T16:00:17+00:00"
-    },
-    {
       "id": "xMKmOG8WYOw",
       "title": "Protecting The Kingdom 🐵 Full Episodes | Curious George",
       "channel": "Curious George",
@@ -1197,24 +1287,6 @@ window.KIDS_DATA = {
       "s": 7,
       "e": 11,
       "published": "2026-11-23T12:00:35+00:00"
-    },
-    {
-      "id": "iM8KPjXXXE8",
-      "title": "엄마 까투리 | S3 | 하루 종일 숲속 친구들과 놀아요! | 전체 이야기 이어보기 | 모아보기 연속보기❤️",
-      "channel": "엄마 까투리",
-      "category": "ko",
-      "s": 0,
-      "e": 19,
-      "published": "2026-11-23T10:08:20+00:00"
-    },
-    {
-      "id": "woVEjNnAYDI",
-      "title": "Save the Fish Family!🐠 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
-      "channel": "Curious George",
-      "category": "story",
-      "s": 12,
-      "e": 17,
-      "published": "2026-11-22T15:00:18+00:00"
     },
     {
       "id": "vd-87V5LVIQ",
@@ -1559,15 +1631,6 @@ window.KIDS_DATA = {
       "published": "2026-11-18T00:00:08+00:00"
     },
     {
-      "id": "LmAcapo9in4",
-      "title": "Boo Boo! Baby Car Got Scared! | Easy Nursery Rhymes | Pinkfong Official",
-      "channel": "Pinkfong (Baby Shark)",
-      "category": "song",
-      "s": 0,
-      "e": 19,
-      "published": "2026-11-17T23:00:17+00:00"
-    },
-    {
       "id": "UI4Z-rz-WZ4",
       "title": "Caillou the Jungle Explorer | Caillou | Cartoons For Kids",
       "channel": "Caillou",
@@ -1593,15 +1656,6 @@ window.KIDS_DATA = {
       "s": 5,
       "e": 11,
       "published": "2026-11-17T12:00:10+00:00"
-    },
-    {
-      "id": "4YNfO31yRP8",
-      "title": "Cooking Dinner Song | Making a Mess with JJ | CoComelon Nursery Rhymes & Kids Songs",
-      "channel": "Cocomelon",
-      "category": "song",
-      "s": 0,
-      "e": 19,
-      "published": "2026-11-17T08:00:31+00:00"
     },
     {
       "id": "U1xNpIGQoyI",
@@ -1685,15 +1739,6 @@ window.KIDS_DATA = {
       "published": "2026-11-14T12:00:22+00:00"
     },
     {
-      "id": "CnpSK0xGDaM",
-      "title": "Color Songs for Kids | Kids Learn Colours Compilation | Colourblocks",
-      "channel": "Colourblocks",
-      "category": "know",
-      "s": 7,
-      "e": 11,
-      "published": "2026-11-14T11:45:23+00:00"
-    },
-    {
       "id": "4lu1ZDo6AZo",
       "title": "[한글떼 공부방] ㅡ편 | 한글떼 | 시즌2 제19-1화 | Hangul Buddies",
       "channel": "한글떼",
@@ -1701,15 +1746,6 @@ window.KIDS_DATA = {
       "s": 8,
       "e": 19,
       "published": "2026-11-14T01:00:16+00:00"
-    },
-    {
-      "id": "NjTxzaHDsyw",
-      "title": "Letter J | Get Ready, Get Set, Let's Learn About the Alphabet! | Jack Hartmann",
-      "channel": "Jack Hartmann",
-      "category": "english",
-      "s": 8,
-      "e": 15,
-      "published": "2026-11-14T00:00:22+00:00"
     },
     {
       "id": "OhmPdBhK4Xs",
@@ -1946,15 +1982,6 @@ window.KIDS_DATA = {
       "published": "2026-10-30T14:22:48+00:00"
     },
     {
-      "id": "EQmcceG4Qr4",
-      "title": "🍬 Trick or Treat! 🎃 Who Will Win the Trick or Treat Challenge? | Pocoyo English | Cartoons for Kids",
-      "channel": "Pocoyo",
-      "category": "story",
-      "s": 4,
-      "e": 10,
-      "published": "2026-10-30T13:00:15+00:00"
-    },
-    {
       "id": "_5qtsA25HRI",
       "title": "Happy Halloween with Daniel! | @DanielTigersNeighbourhood",
       "channel": "Daniel Tiger's Neighborhood",
@@ -2052,15 +2079,6 @@ window.KIDS_DATA = {
       "s": 7,
       "e": 13,
       "published": "2026-10-06T12:00:28+00:00"
-    },
-    {
-      "id": "Hk56IxjNKKs",
-      "title": "Dressing Up For Halloween! | Halloween for School | Daniel Tiger's Neighbourhood",
-      "channel": "Daniel Tiger's Neighborhood",
-      "category": "story",
-      "s": 7,
-      "e": 13,
-      "published": "2026-10-01T12:00:13+00:00"
     },
     {
       "id": "xWkeHDgLjhk",
@@ -2385,15 +2403,6 @@ window.KIDS_DATA = {
       "s": 4,
       "e": 15,
       "published": "2026-05-29T12:00:32+00:00"
-    },
-    {
-      "id": "uO9PdGiSys8",
-      "title": "Sea Animals with Pirate Steve and Maggie! | Teddy Bear Hide and Seek | Bedtime Routine for Kids",
-      "channel": "Steve and Maggie",
-      "category": "english",
-      "s": 6,
-      "e": 13,
-      "published": "2026-05-28T12:45:00+00:00"
     },
     {
       "id": "8KtnrtHRiCg",
